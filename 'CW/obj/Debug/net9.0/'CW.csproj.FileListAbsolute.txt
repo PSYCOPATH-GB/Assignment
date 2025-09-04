@@ -1,0 +1,14 @@
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.AssemblyInfo.cs
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\bin\Debug\net9.0\'CW.exe
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\bin\Debug\net9.0\'CW.deps.json
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\bin\Debug\net9.0\'CW.runtimeconfig.json
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\bin\Debug\net9.0\'CW.dll
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\bin\Debug\net9.0\'CW.pdb
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.dll
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\refint\'CW.dll
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.pdb
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\'CW.genruntimeconfig.cache
+C:\Users\Dell\Desktop\NEW BEGINING\'CW\obj\Debug\net9.0\ref\'CW.dll
